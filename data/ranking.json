@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-27T14:00:19.998Z",
+  "actualizado": "2026-11-29T18:45:22.079Z",
   "region": "LAN",
   "fuente": "opgg",
   "inicio": "2026-10-19",
@@ -72,7 +72,40 @@
     },
     {
       "pos": 3,
-      "cambio": 0,
+      "cambio": 1,
+      "nombre": "Farid",
+      "riotId": "LANivia#FYRWN",
+      "tier": "PLATINUM",
+      "division": "II",
+      "lp": 52,
+      "wins": 27,
+      "losses": 15,
+      "winrate": 64.29,
+      "linea": "MIDDLE",
+      "progreso": 560,
+      "retoWins": 23,
+      "retoLosses": 13,
+      "racha": {
+        "tipo": "W",
+        "n": 5
+      },
+      "campeon": {
+        "nombre": "Anivia",
+        "icono": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Anivia.png",
+        "partidas": 32
+      },
+      "ultimaPartida": "2026-11-29T15:24:20.000Z",
+      "partidasHoy": 3,
+      "enPartida": null,
+      "partidaDesde": null,
+      "twitch": null,
+      "opgg": "https://op.gg/lol/summoners/lan/LANivia-FYRWN",
+      "pendiente": false,
+      "stale": false
+    },
+    {
+      "pos": 4,
+      "cambio": -1,
       "nombre": "Porfirio",
       "riotId": "LuqueGPJ#2208",
       "tier": "PLATINUM",
@@ -93,39 +126,6 @@
       "partidaDesde": null,
       "twitch": null,
       "opgg": "https://op.gg/lol/summoners/lan/LuqueGPJ-2208",
-      "pendiente": false,
-      "stale": false
-    },
-    {
-      "pos": 4,
-      "cambio": 0,
-      "nombre": "Farid",
-      "riotId": "LANivia#FYRWN",
-      "tier": "PLATINUM",
-      "division": "III",
-      "lp": 62,
-      "wins": 24,
-      "losses": 15,
-      "winrate": 61.54,
-      "linea": "MIDDLE",
-      "progreso": 470,
-      "retoWins": 20,
-      "retoLosses": 13,
-      "racha": {
-        "tipo": "W",
-        "n": 2
-      },
-      "campeon": {
-        "nombre": "Anivia",
-        "icono": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Anivia.png",
-        "partidas": 30
-      },
-      "ultimaPartida": "2026-11-26T13:54:09.000Z",
-      "partidasHoy": 0,
-      "enPartida": null,
-      "partidaDesde": null,
-      "twitch": null,
-      "opgg": "https://op.gg/lol/summoners/lan/LANivia-FYRWN",
       "pendiente": false,
       "stale": false
     },

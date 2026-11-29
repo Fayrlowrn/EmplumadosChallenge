@@ -10,6 +10,48 @@
         "lp": 92
       },
       "partidas": {
+        "YyfXz-4rKZ7M7vQ0PG6k7VUd2YE_KuzN8pRSW_Z9d6c=": {
+          "t": "2026-11-29T15:24:20.000Z",
+          "campeon": "Leona",
+          "resultado": "WIN",
+          "k": 1,
+          "d": 2,
+          "a": 17,
+          "pos": "UTILITY",
+          "rango": {
+            "tier": "PLATINUM",
+            "division": "II",
+            "lp": 22
+          }
+        },
+        "YyfXz-4rKZ57kZ2kfm7eG7NYvAQO09y_kJqBVFgZu4w=": {
+          "t": "2026-11-29T14:35:51.000Z",
+          "campeon": "Anivia",
+          "resultado": "WIN",
+          "k": 19,
+          "d": 3,
+          "a": 7,
+          "pos": "MIDDLE",
+          "rango": {
+            "tier": "PLATINUM",
+            "division": "III",
+            "lp": 62
+          }
+        },
+        "YyfXz-4rKZ5IRYRnVNxXa-wLPGFSdv9mQpS9H2LtItg=": {
+          "t": "2026-11-29T13:41:04.000Z",
+          "campeon": "Anivia",
+          "resultado": "WIN",
+          "k": 11,
+          "d": 5,
+          "a": 16,
+          "pos": "MIDDLE",
+          "rango": {
+            "tier": "PLATINUM",
+            "division": "III",
+            "lp": 62
+          }
+        },
         "YyfXz-4rKZ7RfTm26uytU0rz6Tj6uOrWn6CteJUaIBw=": {
           "t": "2026-11-26T13:54:09.000Z",
           "campeon": "Anivia",
@@ -3530,7 +3572,7 @@
     }
   },
   "opgg": {
-    "release": "production-798-1-d62df986",
+    "release": "production-799-1-2333bcf0",
     "renewalStatus": "400c02bdfd8c90756a329b312a7455e73880ad43ec",
     "renewal": "405a04669583947dc03eb8c7f367adf28c8f714e86",
     "getGames": "409a2b9ca50d15e50a4dace93552e3a40113dc2753"
