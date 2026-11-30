@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T09:46:06.169Z",
+  "actualizado": "2026-11-30T22:57:20.191Z",
   "region": "LAN",
   "fuente": "opgg",
   "inicio": "2026-10-19",
@@ -76,26 +76,26 @@
       "nombre": "Farid",
       "riotId": "LANivia#FYRWN",
       "tier": "PLATINUM",
-      "division": "I",
-      "lp": 2,
+      "division": "II",
+      "lp": 92,
       "wins": 29,
-      "losses": 16,
-      "winrate": 64.44,
+      "losses": 17,
+      "winrate": 63.04,
       "linea": "MIDDLE",
-      "progreso": 610,
+      "progreso": 600,
       "retoWins": 25,
-      "retoLosses": 14,
+      "retoLosses": 15,
       "racha": {
         "tipo": "L",
-        "n": 1
+        "n": 2
       },
       "campeon": {
         "nombre": "Anivia",
         "icono": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Anivia.png",
-        "partidas": 35
+        "partidas": 36
       },
-      "ultimaPartida": "2026-11-29T23:55:50.000Z",
-      "partidasHoy": 0,
+      "ultimaPartida": "2026-11-30T13:01:33.000Z",
+      "partidasHoy": 1,
       "enPartida": null,
       "partidaDesde": null,
       "twitch": null,
