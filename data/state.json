@@ -10,6 +10,48 @@
         "lp": 92
       },
       "partidas": {
+        "YyfXz-4rKZ6ETY1nk4QVQyPqOb_I2rQR5DrtkFvQ1lE=": {
+          "t": "2026-11-29T23:55:50.000Z",
+          "campeon": "Anivia",
+          "resultado": "LOSE",
+          "k": 3,
+          "d": 7,
+          "a": 1,
+          "pos": "MIDDLE",
+          "rango": {
+            "tier": "PLATINUM",
+            "division": "II",
+            "lp": 52
+          }
+        },
+        "YyfXz-4rKZ4_6Stz3QBPxOZ0Ib4q4xzI-dBeMf44Mt4=": {
+          "t": "2026-11-29T23:05:36.000Z",
+          "campeon": "Anivia",
+          "resultado": "WIN",
+          "k": 10,
+          "d": 4,
+          "a": 14,
+          "pos": "MIDDLE",
+          "rango": {
+            "tier": "PLATINUM",
+            "division": "II",
+            "lp": 52
+          }
+        },
+        "YyfXz-4rKZ5xeOezTQJ_JR7v0ex4ofRcgk-Dm0af0ks=": {
+          "t": "2026-11-29T22:18:20.000Z",
+          "campeon": "Anivia",
+          "resultado": "WIN",
+          "k": 6,
+          "d": 1,
+          "a": 8,
+          "pos": "UTILITY",
+          "rango": {
+            "tier": "PLATINUM",
+            "division": "II",
+            "lp": 52
+          }
+        },
         "YyfXz-4rKZ7M7vQ0PG6k7VUd2YE_KuzN8pRSW_Z9d6c=": {
           "t": "2026-11-29T15:24:20.000Z",
           "campeon": "Leona",
@@ -601,6 +643,20 @@
         "lp": 31
       },
       "partidas": {
+        "YyfXz-4rKZ6oZBxN-Xb5nbVfyeKkZeDDxEqXDz8ZPDQ=": {
+          "t": "2026-11-29T19:36:49.000Z",
+          "campeon": "Ezreal",
+          "resultado": "LOSE",
+          "k": 10,
+          "d": 6,
+          "a": 10,
+          "pos": "BOTTOM",
+          "rango": {
+            "tier": "EMERALD",
+            "division": "II",
+            "lp": 3
+          }
+        },
         "YyfXz-4rKZ6ljNguhDnRMjbbipjz27FNzq2Su5cp_70=": {
           "t": "2026-11-24T00:09:50.000Z",
           "campeon": "Yunara",
