@@ -3615,12 +3615,12 @@
     }
   },
   "baseline": {
-    "dia": "2026-11-29",
+    "dia": "2026-11-30",
     "posiciones": {
       "Edwin": 1,
       "Brandon": 2,
-      "Porfirio": 3,
-      "Farid": 4,
+      "Farid": 3,
+      "Porfirio": 4,
       "Racecore": 5,
       "Diego": 6,
       "Luis": 7,
@@ -3628,7 +3628,7 @@
     }
   },
   "opgg": {
-    "release": "production-799-1-2333bcf0",
+    "release": "production-802-1-5e661596",
     "renewalStatus": "400c02bdfd8c90756a329b312a7455e73880ad43ec",
     "renewal": "405a04669583947dc03eb8c7f367adf28c8f714e86",
     "getGames": "409a2b9ca50d15e50a4dace93552e3a40113dc2753"
