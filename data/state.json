@@ -10,6 +10,20 @@
         "lp": 92
       },
       "partidas": {
+        "YyfXz-4rKZ51d4GoKGb7YfkuJYvJPP9ba6lI53gDfxI=": {
+          "t": "2026-11-30T23:57:49.000Z",
+          "campeon": "Anivia",
+          "resultado": "LOSE",
+          "k": 7,
+          "d": 14,
+          "a": 4,
+          "pos": "MIDDLE",
+          "rango": {
+            "tier": "PLATINUM",
+            "division": "II",
+            "lp": 92
+          }
+        },
         "YyfXz-4rKZ6jbtSYQKdRLuSqkXkKqa47BZAKhpJrBb4=": {
           "t": "2026-11-30T13:01:33.000Z",
           "campeon": "Anivia",
@@ -657,6 +671,34 @@
         "lp": 31
       },
       "partidas": {
+        "YyfXz-4rKZ4WNvyy0ZEw1w-gBMlMy5rtQzAS0BsWfkE=": {
+          "t": "2026-12-01T02:07:59.000Z",
+          "campeon": "Tahm Kench",
+          "resultado": "LOSE",
+          "k": 4,
+          "d": 10,
+          "a": 1,
+          "pos": "TOP",
+          "rango": {
+            "tier": "EMERALD",
+            "division": "III",
+            "lp": 84
+          }
+        },
+        "YyfXz-4rKZ7_ew8JbMbQiIDV1tegqF-2UXCxpGPlwjQ=": {
+          "t": "2026-12-01T01:26:59.000Z",
+          "campeon": "Jhin",
+          "resultado": "LOSE",
+          "k": 9,
+          "d": 6,
+          "a": 16,
+          "pos": "BOTTOM",
+          "rango": {
+            "tier": "EMERALD",
+            "division": "III",
+            "lp": 84
+          }
+        },
         "YyfXz-4rKZ6oZBxN-Xb5nbVfyeKkZeDDxEqXDz8ZPDQ=": {
           "t": "2026-11-29T19:36:49.000Z",
           "campeon": "Ezreal",
@@ -3629,7 +3671,7 @@
     }
   },
   "baseline": {
-    "dia": "2026-11-30",
+    "dia": "2026-12-01",
     "posiciones": {
       "Edwin": 1,
       "Brandon": 2,
@@ -3642,7 +3684,7 @@
     }
   },
   "opgg": {
-    "release": "production-805-1-35494ab4",
+    "release": "production-812-1-bf506240",
     "renewalStatus": "400c02bdfd8c90756a329b312a7455e73880ad43ec",
     "renewal": "405a04669583947dc03eb8c7f367adf28c8f714e86",
     "getGames": "409a2b9ca50d15e50a4dace93552e3a40113dc2753"

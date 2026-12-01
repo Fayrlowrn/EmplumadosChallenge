@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T22:57:20.191Z",
+  "actualizado": "2026-12-01T11:42:59.563Z",
   "region": "LAN",
   "fuente": "opgg",
   "inicio": "2026-10-19",
@@ -44,24 +44,24 @@
       "riotId": "Bjango#Bj4",
       "tier": "EMERALD",
       "division": "III",
-      "lp": 84,
+      "lp": 46,
       "wins": 50,
-      "losses": 45,
-      "winrate": 52.63,
+      "losses": 47,
+      "winrate": 51.55,
       "linea": "BOTTOM",
-      "progreso": 153,
+      "progreso": 115,
       "retoWins": 17,
-      "retoLosses": 13,
+      "retoLosses": 15,
       "racha": {
         "tipo": "L",
-        "n": 6
+        "n": 8
       },
       "campeon": {
         "nombre": "Jhin",
         "icono": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Jhin.png",
-        "partidas": 7
+        "partidas": 8
       },
-      "ultimaPartida": "2026-11-29T19:36:49.000Z",
+      "ultimaPartida": "2026-12-01T02:07:59.000Z",
       "partidasHoy": 0,
       "enPartida": null,
       "partidaDesde": null,
@@ -77,25 +77,25 @@
       "riotId": "LANivia#FYRWN",
       "tier": "PLATINUM",
       "division": "II",
-      "lp": 92,
+      "lp": 82,
       "wins": 29,
-      "losses": 17,
-      "winrate": 63.04,
+      "losses": 18,
+      "winrate": 61.7,
       "linea": "MIDDLE",
-      "progreso": 600,
+      "progreso": 590,
       "retoWins": 25,
-      "retoLosses": 15,
+      "retoLosses": 16,
       "racha": {
         "tipo": "L",
-        "n": 2
+        "n": 3
       },
       "campeon": {
         "nombre": "Anivia",
         "icono": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Anivia.png",
-        "partidas": 36
+        "partidas": 37
       },
-      "ultimaPartida": "2026-11-30T13:01:33.000Z",
-      "partidasHoy": 1,
+      "ultimaPartida": "2026-11-30T23:57:49.000Z",
+      "partidasHoy": 0,
       "enPartida": null,
       "partidaDesde": null,
       "twitch": null,
