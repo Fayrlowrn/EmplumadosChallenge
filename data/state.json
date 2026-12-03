@@ -699,6 +699,76 @@
         "lp": 31
       },
       "partidas": {
+        "YyfXz-4rKZ6_sZEDAGeVwFxv0FKrEaIGxFx81Ds8Ojo=": {
+          "t": "2026-12-03T02:00:50.000Z",
+          "campeon": "Jhin",
+          "resultado": "LOSE",
+          "k": 13,
+          "d": 8,
+          "a": 16,
+          "pos": "BOTTOM",
+          "rango": {
+            "tier": "EMERALD",
+            "division": "III",
+            "lp": 46
+          }
+        },
+        "YyfXz-4rKZ7CrQTpu6X1NKe2j8t_Li79MPfDxanjHGw=": {
+          "t": "2026-12-03T01:01:35.000Z",
+          "campeon": "Ezreal",
+          "resultado": "WIN",
+          "k": 3,
+          "d": 6,
+          "a": 4,
+          "pos": "BOTTOM",
+          "rango": {
+            "tier": "EMERALD",
+            "division": "III",
+            "lp": 46
+          }
+        },
+        "YyfXz-4rKZ5Maw-1uZchPmpgOi-2GED8oX3oBnVAoyw=": {
+          "t": "2026-12-03T00:30:58.000Z",
+          "campeon": "Ziggs",
+          "resultado": "LOSE",
+          "k": 5,
+          "d": 10,
+          "a": 5,
+          "pos": "BOTTOM",
+          "rango": {
+            "tier": "EMERALD",
+            "division": "III",
+            "lp": 46
+          }
+        },
+        "YyfXz-4rKZ74ppO07zs1wnts8G2R5gAHODW1uc0Sza4=": {
+          "t": "2026-12-02T23:47:23.000Z",
+          "campeon": "Jhin",
+          "resultado": "WIN",
+          "k": 7,
+          "d": 3,
+          "a": 11,
+          "pos": "BOTTOM",
+          "rango": {
+            "tier": "EMERALD",
+            "division": "III",
+            "lp": 46
+          }
+        },
+        "YyfXz-4rKZ7bTL70m1nJ2-l5C84RV_IeYSj4spGes6s=": {
+          "t": "2026-12-02T23:03:58.000Z",
+          "campeon": "Smolder",
+          "resultado": "LOSE",
+          "k": 3,
+          "d": 6,
+          "a": 1,
+          "pos": "BOTTOM",
+          "rango": {
+            "tier": "EMERALD",
+            "division": "III",
+            "lp": 46
+          }
+        },
         "YyfXz-4rKZ4WNvyy0ZEw1w-gBMlMy5rtQzAS0BsWfkE=": {
           "t": "2026-12-01T02:07:59.000Z",
           "campeon": "Tahm Kench",
@@ -3727,7 +3797,7 @@
     }
   },
   "baseline": {
-    "dia": "2026-12-02",
+    "dia": "2026-12-03",
     "posiciones": {
       "Edwin": 1,
       "Brandon": 2,
@@ -3740,7 +3810,7 @@
     }
   },
   "opgg": {
-    "release": "production-822-1-ffae4813",
+    "release": "production-838-1-3de8eda4",
     "renewalStatus": "400c02bdfd8c90756a329b312a7455e73880ad43ec",
     "renewal": "405a04669583947dc03eb8c7f367adf28c8f714e86",
     "getGames": "409a2b9ca50d15e50a4dace93552e3a40113dc2753"

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T09:31:20.805Z",
+  "actualizado": "2026-12-03T12:00:15.195Z",
   "region": "LAN",
   "fuente": "opgg",
   "inicio": "2026-10-19",
@@ -44,24 +44,24 @@
       "riotId": "Bjango#Bj4",
       "tier": "EMERALD",
       "division": "III",
-      "lp": 46,
-      "wins": 50,
-      "losses": 47,
-      "winrate": 51.55,
+      "lp": 28,
+      "wins": 52,
+      "losses": 50,
+      "winrate": 50.98,
       "linea": "BOTTOM",
-      "progreso": 115,
-      "retoWins": 17,
-      "retoLosses": 15,
+      "progreso": 97,
+      "retoWins": 19,
+      "retoLosses": 18,
       "racha": {
         "tipo": "L",
-        "n": 8
+        "n": 1
       },
       "campeon": {
         "nombre": "Jhin",
         "icono": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Jhin.png",
-        "partidas": 8
+        "partidas": 10
       },
-      "ultimaPartida": "2026-12-01T02:07:59.000Z",
+      "ultimaPartida": "2026-12-03T02:00:50.000Z",
       "partidasHoy": 0,
       "enPartida": null,
       "partidaDesde": null,
