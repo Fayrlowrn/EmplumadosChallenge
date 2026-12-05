@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T12:00:15.195Z",
+  "actualizado": "2026-12-05T13:51:58.554Z",
   "region": "LAN",
   "fuente": "opgg",
   "inicio": "2026-10-19",
@@ -136,25 +136,25 @@
       "riotId": "5tyleWars#LAN",
       "tier": "GOLD",
       "division": "II",
-      "lp": 21,
-      "wins": 23,
-      "losses": 7,
-      "winrate": 76.67,
+      "lp": 51,
+      "wins": 25,
+      "losses": 10,
+      "winrate": 71.43,
       "linea": "MIDDLE",
-      "progreso": 664,
-      "retoWins": 23,
-      "retoLosses": 7,
+      "progreso": 694,
+      "retoWins": 25,
+      "retoLosses": 10,
       "racha": {
-        "tipo": "L",
+        "tipo": "W",
         "n": 1
       },
       "campeon": {
         "nombre": "Yone",
         "icono": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Yone.png",
-        "partidas": 14
+        "partidas": 15
       },
-      "ultimaPartida": "2026-11-22T23:36:40.000Z",
-      "partidasHoy": 0,
+      "ultimaPartida": "2026-12-05T08:42:07.000Z",
+      "partidasHoy": 4,
       "enPartida": null,
       "partidaDesde": null,
       "twitch": null,
@@ -226,7 +226,7 @@
       "twitch": null,
       "opgg": "https://op.gg/lol/summoners/lan/%C3%91emalod%C3%B3n-0904",
       "pendiente": false,
-      "stale": false
+      "stale": true
     },
     {
       "pos": 8,
@@ -259,7 +259,7 @@
       "twitch": null,
       "opgg": "https://op.gg/lol/summoners/lan/Oscar1334-LAN",
       "pendiente": false,
-      "stale": false
+      "stale": true
     }
   ]
 }

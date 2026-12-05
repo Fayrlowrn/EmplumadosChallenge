@@ -3392,6 +3392,76 @@
         "losses": 1
       },
       "partidas": {
+        "YyfXz-4rKZ5zd0_aJhixk6w1v2Y0HRLawTO7PJOymPE=": {
+          "t": "2026-12-05T08:42:07.000Z",
+          "campeon": "Ashe",
+          "resultado": "WIN",
+          "k": 14,
+          "d": 6,
+          "a": 9,
+          "pos": "BOTTOM",
+          "rango": {
+            "tier": "GOLD",
+            "division": "II",
+            "lp": 21
+          }
+        },
+        "YyfXz-4rKZ7DlkNdYH_ug0FRQScczXhB8tnyznHWmC0=": {
+          "t": "2026-12-05T08:04:32.000Z",
+          "campeon": "Akali",
+          "resultado": "LOSE",
+          "k": 1,
+          "d": 3,
+          "a": 5,
+          "pos": "MIDDLE",
+          "rango": {
+            "tier": "GOLD",
+            "division": "II",
+            "lp": 21
+          }
+        },
+        "YyfXz-4rKZ6E4U0x94CREex8x87SiyAvDhzYdFQxjas=": {
+          "t": "2026-12-05T07:36:45.000Z",
+          "campeon": "Vi",
+          "resultado": "LOSE",
+          "k": 15,
+          "d": 6,
+          "a": 16,
+          "pos": "JUNGLE",
+          "rango": {
+            "tier": "GOLD",
+            "division": "II",
+            "lp": 21
+          }
+        },
+        "YyfXz-4rKZ5rKWyXxLjhewYRZFq7A0XRULallHAi56w=": {
+          "t": "2026-12-05T06:57:48.000Z",
+          "campeon": "Yone",
+          "resultado": "LOSE",
+          "k": 9,
+          "d": 7,
+          "a": 3,
+          "pos": "MIDDLE",
+          "rango": {
+            "tier": "GOLD",
+            "division": "II",
+            "lp": 21
+          }
+        },
+        "YyfXz-4rKZ7z0o5EEeXJ4I8p4nKJD3SAM1hyIKtrKI0=": {
+          "t": "2026-12-05T05:09:34.000Z",
+          "campeon": "Jhin",
+          "resultado": "WIN",
+          "k": 14,
+          "d": 2,
+          "a": 9,
+          "pos": "BOTTOM",
+          "rango": {
+            "tier": "GOLD",
+            "division": "II",
+            "lp": 21
+          }
+        },
         "YyfXz-4rKZ5cpjU3i0swMPJQJXQCPXMt4vUNj-e2qgQ=": {
           "t": "2026-11-22T23:36:40.000Z",
           "campeon": "Yone",
@@ -3797,7 +3867,7 @@
     }
   },
   "baseline": {
-    "dia": "2026-12-04",
+    "dia": "2026-12-05",
     "posiciones": {
       "Edwin": 1,
       "Brandon": 2,
@@ -3810,9 +3880,9 @@
     }
   },
   "opgg": {
-    "release": "production-859-1-7406dcb0",
-    "getGames": "409a2b9ca50d15e50a4dace93552e3a40113dc2753",
+    "release": "production-861-1-c4599025",
     "renewalStatus": "400c02bdfd8c90756a329b312a7455e73880ad43ec",
-    "renewal": "405a04669583947dc03eb8c7f367adf28c8f714e86"
+    "renewal": "405a04669583947dc03eb8c7f367adf28c8f714e86",
+    "getGames": "409a2b9ca50d15e50a4dace93552e3a40113dc2753"
   }
 }
