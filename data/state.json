@@ -10,6 +10,20 @@
         "lp": 92
       },
       "partidas": {
+        "YyfXz-4rKZ4Du8P1_3qCF9xuFeqJ6Y0SQYQtjAAhxtY=": {
+          "t": "2026-12-06T22:51:19.000Z",
+          "campeon": "Braum",
+          "resultado": "WIN",
+          "k": 3,
+          "d": 12,
+          "a": 32,
+          "pos": "UTILITY",
+          "rango": {
+            "tier": "PLATINUM",
+            "division": "II",
+            "lp": 62
+          }
+        },
         "YyfXz-4rKZ6tM_cG0deVw3zmHSt-EDiSsla5-tKKZq0=": {
           "t": "2026-12-01T14:23:22.000Z",
           "campeon": "Anivia",
@@ -3392,6 +3406,104 @@
         "losses": 1
       },
       "partidas": {
+        "YyfXz-4rKZ5EYW8a0JUgBSzpMYqkAj6pY83uAnDInJc=": {
+          "t": "2026-12-06T23:43:22.000Z",
+          "campeon": "Caitlyn",
+          "resultado": "WIN",
+          "k": 23,
+          "d": 8,
+          "a": 15,
+          "pos": "BOTTOM",
+          "rango": {
+            "tier": "GOLD",
+            "division": "II",
+            "lp": 81
+          }
+        },
+        "YyfXz-4rKZ4jdsfXDT4adaspjmmuivUsFe_TGzefuVA=": {
+          "t": "2026-12-06T22:49:15.000Z",
+          "campeon": "Kai'Sa",
+          "resultado": "LOSE",
+          "k": 8,
+          "d": 4,
+          "a": 4,
+          "pos": "BOTTOM",
+          "rango": {
+            "tier": "GOLD",
+            "division": "II",
+            "lp": 81
+          }
+        },
+        "YyfXz-4rKZ4GnTWSMDJ8Dby4mZQ4N036Jjn5dHs5Wkg=": {
+          "t": "2026-12-06T22:08:18.000Z",
+          "campeon": "Jhin",
+          "resultado": "WIN",
+          "k": 19,
+          "d": 2,
+          "a": 11,
+          "pos": "BOTTOM",
+          "rango": {
+            "tier": "GOLD",
+            "division": "II",
+            "lp": 81
+          }
+        },
+        "YyfXz-4rKZ5QgvTcRzJI2lZ5MreXs8ne94k5FOj-hTg=": {
+          "t": "2026-12-06T21:25:58.000Z",
+          "campeon": "Ashe",
+          "resultado": "WIN",
+          "k": 8,
+          "d": 2,
+          "a": 9,
+          "pos": "BOTTOM",
+          "rango": {
+            "tier": "GOLD",
+            "division": "II",
+            "lp": 81
+          }
+        },
+        "YyfXz-4rKZ4xcZ8CjtNGjfo17R6Q8nrU9YzoEDCbpkw=": {
+          "t": "2026-12-06T20:54:05.000Z",
+          "campeon": "Akali",
+          "resultado": "LOSE",
+          "k": 8,
+          "d": 7,
+          "a": 6,
+          "pos": "MIDDLE",
+          "rango": {
+            "tier": "GOLD",
+            "division": "II",
+            "lp": 81
+          }
+        },
+        "YyfXz-4rKZ47a33Rt0wruzVjiqHEq8KdvQmEh_x-Gbc=": {
+          "t": "2026-12-06T20:08:10.000Z",
+          "campeon": "Ezreal",
+          "resultado": "WIN",
+          "k": 18,
+          "d": 7,
+          "a": 15,
+          "pos": "BOTTOM",
+          "rango": {
+            "tier": "GOLD",
+            "division": "II",
+            "lp": 81
+          }
+        },
+        "YyfXz-4rKZ7HGn4VQMI8tO_pT8AdN0hcymGettXmyxE=": {
+          "t": "2026-12-06T19:19:39.000Z",
+          "campeon": "Jhin",
+          "resultado": "WIN",
+          "k": 4,
+          "d": 3,
+          "a": 1,
+          "pos": "BOTTOM",
+          "rango": {
+            "tier": "GOLD",
+            "division": "II",
+            "lp": 51
+          }
+        },
         "YyfXz-4rKZ5zd0_aJhixk6w1v2Y0HRLawTO7PJOymPE=": {
           "t": "2026-12-05T08:42:07.000Z",
           "campeon": "Ashe",
@@ -3880,7 +3992,7 @@
     }
   },
   "opgg": {
-    "release": "production-865-1-6027e7ae",
+    "release": "production-867-1-4809f0ea",
     "renewalStatus": "400c02bdfd8c90756a329b312a7455e73880ad43ec",
     "renewal": "405a04669583947dc03eb8c7f367adf28c8f714e86",
     "getGames": "409a2b9ca50d15e50a4dace93552e3a40113dc2753"
