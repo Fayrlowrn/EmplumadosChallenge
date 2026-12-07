@@ -3406,6 +3406,20 @@
         "losses": 1
       },
       "partidas": {
+        "YyfXz-4rKZ4SVqOVaYUYvJa-nRyK3eg8-xoEua4vans=": {
+          "t": "2026-12-07T01:18:18.000Z",
+          "campeon": "Ashe",
+          "resultado": "WIN",
+          "k": 8,
+          "d": 8,
+          "a": 18,
+          "pos": "BOTTOM",
+          "rango": {
+            "tier": "GOLD",
+            "division": "I",
+            "lp": 81
+          }
+        },
         "YyfXz-4rKZ5EYW8a0JUgBSzpMYqkAj6pY83uAnDInJc=": {
           "t": "2026-12-06T23:43:22.000Z",
           "campeon": "Caitlyn",
@@ -3979,7 +3993,7 @@
     }
   },
   "baseline": {
-    "dia": "2026-12-06",
+    "dia": "2026-12-07",
     "posiciones": {
       "Edwin": 1,
       "Brandon": 2,
@@ -3992,7 +4006,7 @@
     }
   },
   "opgg": {
-    "release": "production-867-1-4809f0ea",
+    "release": "production-870-1-3123082d",
     "renewalStatus": "400c02bdfd8c90756a329b312a7455e73880ad43ec",
     "renewal": "405a04669583947dc03eb8c7f367adf28c8f714e86",
     "getGames": "409a2b9ca50d15e50a4dace93552e3a40113dc2753"
