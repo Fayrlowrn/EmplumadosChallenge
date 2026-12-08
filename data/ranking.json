@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T09:57:59.868Z",
+  "actualizado": "2026-12-08T20:56:41.050Z",
   "region": "LAN",
   "fuente": "opgg",
   "inicio": "2026-10-19",
@@ -77,25 +77,25 @@
       "riotId": "LANivia#FYRWN",
       "tier": "PLATINUM",
       "division": "II",
-      "lp": 92,
+      "lp": 82,
       "wins": 30,
-      "losses": 20,
-      "winrate": 60,
+      "losses": 21,
+      "winrate": 58.82,
       "linea": "MIDDLE",
-      "progreso": 600,
+      "progreso": 590,
       "retoWins": 26,
-      "retoLosses": 18,
+      "retoLosses": 19,
       "racha": {
-        "tipo": "W",
+        "tipo": "L",
         "n": 1
       },
       "campeon": {
         "nombre": "Anivia",
         "icono": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Anivia.png",
-        "partidas": 39
+        "partidas": 40
       },
-      "ultimaPartida": "2026-12-06T22:51:19.000Z",
-      "partidasHoy": 0,
+      "ultimaPartida": "2026-12-08T14:32:00.000Z",
+      "partidasHoy": 1,
       "enPartida": null,
       "partidaDesde": null,
       "twitch": null,

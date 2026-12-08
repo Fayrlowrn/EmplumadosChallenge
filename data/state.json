@@ -10,6 +10,20 @@
         "lp": 92
       },
       "partidas": {
+        "YyfXz-4rKZ64FBfHFQl7BosfFH-9z0ZdNowTZvjQ2do=": {
+          "t": "2026-12-08T14:32:00.000Z",
+          "campeon": "Anivia",
+          "resultado": "LOSE",
+          "k": 11,
+          "d": 10,
+          "a": 14,
+          "pos": "MIDDLE",
+          "rango": {
+            "tier": "PLATINUM",
+            "division": "II",
+            "lp": 92
+          }
+        },
         "YyfXz-4rKZ4Du8P1_3qCF9xuFeqJ6Y0SQYQtjAAhxtY=": {
           "t": "2026-12-06T22:51:19.000Z",
           "campeon": "Braum",
@@ -4006,7 +4020,7 @@
     }
   },
   "opgg": {
-    "release": "production-873-1-a0cd990c",
+    "release": "production-875-1-1a4a939a",
     "renewalStatus": "400c02bdfd8c90756a329b312a7455e73880ad43ec",
     "renewal": "405a04669583947dc03eb8c7f367adf28c8f714e86",
     "getGames": "409a2b9ca50d15e50a4dace93552e3a40113dc2753"
