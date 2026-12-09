@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T20:56:41.050Z",
+  "actualizado": "2026-12-09T05:35:41.678Z",
   "region": "LAN",
   "fuente": "opgg",
   "inicio": "2026-10-19",
@@ -25,7 +25,7 @@
       },
       "campeon": {
         "nombre": "Kai'Sa",
-        "icono": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Kaisa.png",
+        "icono": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kaisa.png",
         "partidas": 12
       },
       "ultimaPartida": "2026-12-01T14:08:19.000Z",
@@ -58,7 +58,7 @@
       },
       "campeon": {
         "nombre": "Jhin",
-        "icono": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Jhin.png",
+        "icono": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Jhin.png",
         "partidas": 10
       },
       "ultimaPartida": "2026-12-03T02:00:50.000Z",
@@ -91,7 +91,7 @@
       },
       "campeon": {
         "nombre": "Anivia",
-        "icono": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Anivia.png",
+        "icono": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Anivia.png",
         "partidas": 40
       },
       "ultimaPartida": "2026-12-08T14:32:00.000Z",
@@ -150,7 +150,7 @@
       },
       "campeon": {
         "nombre": "Yone",
-        "icono": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Yone.png",
+        "icono": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Yone.png",
         "partidas": 15
       },
       "ultimaPartida": "2026-12-07T01:18:18.000Z",
@@ -183,7 +183,7 @@
       },
       "campeon": {
         "nombre": "Sylas",
-        "icono": "https://ddragon.leagueoflegends.com/cdn/16.23.1/img/champion/Sylas.png",
+        "icono": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Sylas.png",
         "partidas": 6
       },
       "ultimaPartida": "2026-10-27T05:16:40.000Z",
