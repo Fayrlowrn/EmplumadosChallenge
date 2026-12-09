@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T05:35:41.678Z",
+  "actualizado": "2026-12-09T19:25:09.012Z",
   "region": "LAN",
   "fuente": "opgg",
   "inicio": "2026-10-19",
@@ -95,7 +95,7 @@
         "partidas": 40
       },
       "ultimaPartida": "2026-12-08T14:32:00.000Z",
-      "partidasHoy": 1,
+      "partidasHoy": 0,
       "enPartida": null,
       "partidaDesde": null,
       "twitch": null,
