@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-09T19:25:09.012Z",
+  "actualizado": "2026-12-21T19:32:14.427Z",
   "region": "LAN",
   "fuente": "opgg",
   "inicio": "2026-10-19",
@@ -35,7 +35,7 @@
       "twitch": null,
       "opgg": "https://op.gg/lol/summoners/lan/RoyceJr11-LAN",
       "pendiente": false,
-      "stale": false
+      "stale": true
     },
     {
       "pos": 2,
@@ -101,7 +101,7 @@
       "twitch": null,
       "opgg": "https://op.gg/lol/summoners/lan/LANivia-FYRWN",
       "pendiente": false,
-      "stale": false
+      "stale": true
     },
     {
       "pos": 4,
@@ -127,7 +127,7 @@
       "twitch": null,
       "opgg": "https://op.gg/lol/summoners/lan/LuqueGPJ-2208",
       "pendiente": false,
-      "stale": false
+      "stale": true
     },
     {
       "pos": 5,
@@ -193,7 +193,7 @@
       "twitch": null,
       "opgg": "https://op.gg/lol/summoners/lan/akriiuwu-MOSCA",
       "pendiente": false,
-      "stale": false
+      "stale": true
     },
     {
       "pos": 7,
