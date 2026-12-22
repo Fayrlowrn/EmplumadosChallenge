@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-21T19:32:14.427Z",
+  "actualizado": "2026-12-22T01:49:36.437Z",
   "region": "LAN",
   "fuente": "opgg",
   "inicio": "2026-10-19",
@@ -11,31 +11,31 @@
       "riotId": "RoyceJr11#LAN",
       "tier": "DIAMOND",
       "division": "IV",
-      "lp": 13,
+      "lp": 0,
       "wins": 51,
-      "losses": 39,
-      "winrate": 56.67,
+      "losses": 40,
+      "winrate": 56.04,
       "linea": "BOTTOM",
-      "progreso": 578,
+      "progreso": 565,
       "retoWins": 51,
-      "retoLosses": 39,
+      "retoLosses": 40,
       "racha": {
         "tipo": "L",
-        "n": 1
+        "n": 2
       },
       "campeon": {
         "nombre": "Kai'Sa",
         "icono": "https://ddragon.leagueoflegends.com/cdn/16.24.1/img/champion/Kaisa.png",
         "partidas": 12
       },
-      "ultimaPartida": "2026-12-01T14:08:19.000Z",
-      "partidasHoy": 0,
+      "ultimaPartida": "2026-12-21T10:42:57.000Z",
+      "partidasHoy": 1,
       "enPartida": null,
       "partidaDesde": null,
       "twitch": null,
       "opgg": "https://op.gg/lol/summoners/lan/RoyceJr11-LAN",
       "pendiente": false,
-      "stale": true
+      "stale": false
     },
     {
       "pos": 2,
@@ -101,7 +101,7 @@
       "twitch": null,
       "opgg": "https://op.gg/lol/summoners/lan/LANivia-FYRWN",
       "pendiente": false,
-      "stale": true
+      "stale": false
     },
     {
       "pos": 4,
@@ -127,7 +127,7 @@
       "twitch": null,
       "opgg": "https://op.gg/lol/summoners/lan/LuqueGPJ-2208",
       "pendiente": false,
-      "stale": true
+      "stale": false
     },
     {
       "pos": 5,
@@ -193,7 +193,7 @@
       "twitch": null,
       "opgg": "https://op.gg/lol/summoners/lan/akriiuwu-MOSCA",
       "pendiente": false,
-      "stale": true
+      "stale": false
     },
     {
       "pos": 7,

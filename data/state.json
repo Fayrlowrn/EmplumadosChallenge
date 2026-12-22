@@ -1274,6 +1274,20 @@
         "losses": 6
       },
       "partidas": {
+        "YyfXz-4rKZ535_8MqXOTQNBAuoDrdO4Bk3PBVedsmlU=": {
+          "t": "2026-12-21T10:42:57.000Z",
+          "campeon": "Renata Glasc",
+          "resultado": "LOSE",
+          "k": 1,
+          "d": 5,
+          "a": 7,
+          "pos": "UTILITY",
+          "rango": {
+            "tier": "DIAMOND",
+            "division": "IV",
+            "lp": 13
+          }
+        },
         "YyfXz-4rKZ431GWtfa3fK8c8bwZWwaM3zJkxZv29m5U=": {
           "t": "2026-12-01T14:08:19.000Z",
           "campeon": "Zyra",
