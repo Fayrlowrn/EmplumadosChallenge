@@ -18,11 +18,7 @@
           "d": 10,
           "a": 14,
           "pos": "MIDDLE",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "II",
-            "lp": 92
-          }
+          "rango": null
         },
         "YyfXz-4rKZ4Du8P1_3qCF9xuFeqJ6Y0SQYQtjAAhxtY=": {
           "t": "2026-12-06T22:51:19.000Z",
@@ -32,11 +28,7 @@
           "d": 12,
           "a": 32,
           "pos": "UTILITY",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "II",
-            "lp": 62
-          }
+          "rango": null
         },
         "YyfXz-4rKZ6tM_cG0deVw3zmHSt-EDiSsla5-tKKZq0=": {
           "t": "2026-12-01T14:23:22.000Z",
@@ -46,11 +38,7 @@
           "d": 9,
           "a": 3,
           "pos": "MIDDLE",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "II",
-            "lp": 82
-          }
+          "rango": null
         },
         "YyfXz-4rKZ5Wi9PLzdebrXwbBUzfr2GWwOZq_jqh0es=": {
           "t": "2026-12-01T13:45:34.000Z",
@@ -60,11 +48,7 @@
           "d": 11,
           "a": 14,
           "pos": "MIDDLE",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "II",
-            "lp": 82
-          }
+          "rango": null
         },
         "YyfXz-4rKZ51d4GoKGb7YfkuJYvJPP9ba6lI53gDfxI=": {
           "t": "2026-11-30T23:57:49.000Z",
@@ -74,11 +58,7 @@
           "d": 14,
           "a": 4,
           "pos": "MIDDLE",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "II",
-            "lp": 92
-          }
+          "rango": null
         },
         "YyfXz-4rKZ6jbtSYQKdRLuSqkXkKqa47BZAKhpJrBb4=": {
           "t": "2026-11-30T13:01:33.000Z",
@@ -88,11 +68,7 @@
           "d": 13,
           "a": 8,
           "pos": "MIDDLE",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "I",
-            "lp": 2
-          }
+          "rango": null
         },
         "YyfXz-4rKZ6ETY1nk4QVQyPqOb_I2rQR5DrtkFvQ1lE=": {
           "t": "2026-11-29T23:55:50.000Z",
@@ -102,11 +78,7 @@
           "d": 7,
           "a": 1,
           "pos": "MIDDLE",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "II",
-            "lp": 52
-          }
+          "rango": null
         },
         "YyfXz-4rKZ4_6Stz3QBPxOZ0Ib4q4xzI-dBeMf44Mt4=": {
           "t": "2026-11-29T23:05:36.000Z",
@@ -116,11 +88,7 @@
           "d": 4,
           "a": 14,
           "pos": "MIDDLE",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "II",
-            "lp": 52
-          }
+          "rango": null
         },
         "YyfXz-4rKZ5xeOezTQJ_JR7v0ex4ofRcgk-Dm0af0ks=": {
           "t": "2026-11-29T22:18:20.000Z",
@@ -130,11 +98,7 @@
           "d": 1,
           "a": 8,
           "pos": "UTILITY",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "II",
-            "lp": 52
-          }
+          "rango": null
         },
         "YyfXz-4rKZ7M7vQ0PG6k7VUd2YE_KuzN8pRSW_Z9d6c=": {
           "t": "2026-11-29T15:24:20.000Z",
@@ -144,11 +108,7 @@
           "d": 2,
           "a": 17,
           "pos": "UTILITY",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "II",
-            "lp": 22
-          }
+          "rango": null
         },
         "YyfXz-4rKZ57kZ2kfm7eG7NYvAQO09y_kJqBVFgZu4w=": {
           "t": "2026-11-29T14:35:51.000Z",
@@ -158,11 +118,7 @@
           "d": 3,
           "a": 7,
           "pos": "MIDDLE",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "III",
-            "lp": 62
-          }
+          "rango": null
         },
         "YyfXz-4rKZ5IRYRnVNxXa-wLPGFSdv9mQpS9H2LtItg=": {
           "t": "2026-11-29T13:41:04.000Z",
@@ -172,11 +128,7 @@
           "d": 5,
           "a": 16,
           "pos": "MIDDLE",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "III",
-            "lp": 62
-          }
+          "rango": null
         },
         "YyfXz-4rKZ7RfTm26uytU0rz6Tj6uOrWn6CteJUaIBw=": {
           "t": "2026-11-26T13:54:09.000Z",
@@ -186,11 +138,7 @@
           "d": 7,
           "a": 6,
           "pos": "MIDDLE",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "III",
-            "lp": 32
-          }
+          "rango": null
         },
         "YyfXz-4rKZ6-5FwKeSEt5cAzZFB2ESeAEl9h7VDenFI=": {
           "t": "2026-11-26T12:41:33.000Z",
@@ -200,11 +148,7 @@
           "d": 0,
           "a": 0,
           "pos": "UTILITY",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "III",
-            "lp": 42
-          }
+          "rango": null
         },
         "YyfXz-4rKZ475DvdrQg_EQayxwQmMf4I5Xk0YuJpuNI=": {
           "t": "2026-11-26T01:49:44.000Z",
@@ -214,11 +158,7 @@
           "d": 4,
           "a": 19,
           "pos": "UTILITY",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "III",
-            "lp": 12
-          }
+          "rango": null
         },
         "YyfXz-4rKZ4Zubj516n24DmQ-zTbE-EgyiupgkMmJ0s=": {
           "t": "2026-11-24T00:40:07.000Z",
@@ -228,11 +168,7 @@
           "d": 2,
           "a": 2,
           "pos": "TOP",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "III",
-            "lp": 12
-          }
+          "rango": null
         },
         "YyfXz-4rKZ6YADwxE-obtO_rS-wxeAQs__8BtYQG8ts=": {
           "t": "2026-11-24T00:22:37.000Z",
@@ -242,11 +178,7 @@
           "d": 2,
           "a": 1,
           "pos": "MIDDLE",
-          "rango": {
-            "tier": "PLATINUM",
-            "division": "III",
-            "lp": 12
-          }
+          "rango": null
         },
         "YyfXz-4rKZ7i-KP2DsLjisR_npop0m7nhfn3IKg4MBY=": {
           "t": "2026-11-16T20:07:40.000Z",
@@ -735,11 +667,7 @@
           "d": 8,
           "a": 16,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "EMERALD",
-            "division": "III",
-            "lp": 46
-          }
+          "rango": null
         },
         "YyfXz-4rKZ7CrQTpu6X1NKe2j8t_Li79MPfDxanjHGw=": {
           "t": "2026-12-03T01:01:35.000Z",
@@ -749,11 +677,7 @@
           "d": 6,
           "a": 4,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "EMERALD",
-            "division": "III",
-            "lp": 46
-          }
+          "rango": null
         },
         "YyfXz-4rKZ5Maw-1uZchPmpgOi-2GED8oX3oBnVAoyw=": {
           "t": "2026-12-03T00:30:58.000Z",
@@ -763,11 +687,7 @@
           "d": 10,
           "a": 5,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "EMERALD",
-            "division": "III",
-            "lp": 46
-          }
+          "rango": null
         },
         "YyfXz-4rKZ74ppO07zs1wnts8G2R5gAHODW1uc0Sza4=": {
           "t": "2026-12-02T23:47:23.000Z",
@@ -777,11 +697,7 @@
           "d": 3,
           "a": 11,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "EMERALD",
-            "division": "III",
-            "lp": 46
-          }
+          "rango": null
         },
         "YyfXz-4rKZ7bTL70m1nJ2-l5C84RV_IeYSj4spGes6s=": {
           "t": "2026-12-02T23:03:58.000Z",
@@ -791,11 +707,7 @@
           "d": 6,
           "a": 1,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "EMERALD",
-            "division": "III",
-            "lp": 46
-          }
+          "rango": null
         },
         "YyfXz-4rKZ4WNvyy0ZEw1w-gBMlMy5rtQzAS0BsWfkE=": {
           "t": "2026-12-01T02:07:59.000Z",
@@ -805,11 +717,7 @@
           "d": 10,
           "a": 1,
           "pos": "TOP",
-          "rango": {
-            "tier": "EMERALD",
-            "division": "III",
-            "lp": 84
-          }
+          "rango": null
         },
         "YyfXz-4rKZ7_ew8JbMbQiIDV1tegqF-2UXCxpGPlwjQ=": {
           "t": "2026-12-01T01:26:59.000Z",
@@ -819,11 +727,7 @@
           "d": 6,
           "a": 16,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "EMERALD",
-            "division": "III",
-            "lp": 84
-          }
+          "rango": null
         },
         "YyfXz-4rKZ6oZBxN-Xb5nbVfyeKkZeDDxEqXDz8ZPDQ=": {
           "t": "2026-11-29T19:36:49.000Z",
@@ -833,11 +737,7 @@
           "d": 6,
           "a": 10,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "EMERALD",
-            "division": "II",
-            "lp": 3
-          }
+          "rango": null
         },
         "YyfXz-4rKZ6ljNguhDnRMjbbipjz27FNzq2Su5cp_70=": {
           "t": "2026-11-24T00:09:50.000Z",
@@ -847,11 +747,7 @@
           "d": 7,
           "a": 6,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "EMERALD",
-            "division": "II",
-            "lp": 60
-          }
+          "rango": null
         },
         "YyfXz-4rKZ7dz2cZm1wvmxZO1PaS3wajuMEsVSS6o2k=": {
           "t": "2026-11-23T23:30:04.000Z",
@@ -861,11 +757,7 @@
           "d": 4,
           "a": 5,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "EMERALD",
-            "division": "II",
-            "lp": 60
-          }
+          "rango": null
         },
         "YyfXz-4rKZ6d4gAgUpv2QQ8-mqmDgVb11wptugtYm1k=": {
           "t": "2026-11-23T22:56:46.000Z",
@@ -875,11 +767,7 @@
           "d": 11,
           "a": 7,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "EMERALD",
-            "division": "II",
-            "lp": 60
-          }
+          "rango": null
         },
         "YyfXz-4rKZ7QfXjqtHnHbznFlsPP2njaSsroA5sZKS0=": {
           "t": "2026-11-23T00:42:11.000Z",
@@ -889,11 +777,7 @@
           "d": 7,
           "a": 12,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "EMERALD",
-            "division": "II",
-            "lp": 79
-          }
+          "rango": null
         },
         "YyfXz-4rKZ7Emoyyo3qxhmEf71HKA2HAy-_-90yFesc=": {
           "t": "2026-11-22T23:54:51.000Z",
@@ -903,11 +787,7 @@
           "d": 8,
           "a": 12,
           "pos": "MIDDLE",
-          "rango": {
-            "tier": "EMERALD",
-            "division": "II",
-            "lp": 76
-          }
+          "rango": null
         },
         "YyfXz-4rKZ6f85yLSlZJFb77W-1cplvOrJHZcc1YMV0=": {
           "t": "2026-11-22T23:06:46.000Z",
@@ -917,11 +797,7 @@
           "d": 2,
           "a": 9,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "EMERALD",
-            "division": "II",
-            "lp": 76
-          }
+          "rango": null
         },
         "YyfXz-4rKZ4ygp-4zHKpJ_SN-VL3hruL98ZOwH89IEQ=": {
           "t": "2026-11-22T22:33:56.000Z",
@@ -931,11 +807,7 @@
           "d": 6,
           "a": 8,
           "pos": "TOP",
-          "rango": {
-            "tier": "EMERALD",
-            "division": "II",
-            "lp": 54
-          }
+          "rango": null
         },
         "YyfXz-4rKZ7ahyUmc9S6YEFfFvrGJUVofSx_c7S1eyA=": {
           "t": "2026-11-17T23:41:12.000Z",
@@ -1282,11 +1154,7 @@
           "d": 5,
           "a": 7,
           "pos": "UTILITY",
-          "rango": {
-            "tier": "DIAMOND",
-            "division": "IV",
-            "lp": 13
-          }
+          "rango": null
         },
         "YyfXz-4rKZ431GWtfa3fK8c8bwZWwaM3zJkxZv29m5U=": {
           "t": "2026-12-01T14:08:19.000Z",
@@ -1296,11 +1164,7 @@
           "d": 11,
           "a": 33,
           "pos": "UTILITY",
-          "rango": {
-            "tier": "DIAMOND",
-            "division": "IV",
-            "lp": 17
-          }
+          "rango": null
         },
         "YyfXz-4rKZ6EPp2k1YAvS-ERV1WxVSfGnI0Y09coUfk=": {
           "t": "2026-12-01T13:21:57.000Z",
@@ -1310,11 +1174,7 @@
           "d": 2,
           "a": 11,
           "pos": "UTILITY",
-          "rango": {
-            "tier": "DIAMOND",
-            "division": "IV",
-            "lp": 17
-          }
+          "rango": null
         },
         "YyfXz-4rKZ5lRFYc-9njiMf-JrEwK542-EBro5ZQwMU=": {
           "t": "2026-11-13T07:18:30.000Z",
@@ -3442,11 +3302,7 @@
           "d": 8,
           "a": 18,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "GOLD",
-            "division": "I",
-            "lp": 81
-          }
+          "rango": null
         },
         "YyfXz-4rKZ5EYW8a0JUgBSzpMYqkAj6pY83uAnDInJc=": {
           "t": "2026-12-06T23:43:22.000Z",
@@ -3456,11 +3312,7 @@
           "d": 8,
           "a": 15,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "GOLD",
-            "division": "II",
-            "lp": 81
-          }
+          "rango": null
         },
         "YyfXz-4rKZ4jdsfXDT4adaspjmmuivUsFe_TGzefuVA=": {
           "t": "2026-12-06T22:49:15.000Z",
@@ -3470,11 +3322,7 @@
           "d": 4,
           "a": 4,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "GOLD",
-            "division": "II",
-            "lp": 81
-          }
+          "rango": null
         },
         "YyfXz-4rKZ4GnTWSMDJ8Dby4mZQ4N036Jjn5dHs5Wkg=": {
           "t": "2026-12-06T22:08:18.000Z",
@@ -3484,11 +3332,7 @@
           "d": 2,
           "a": 11,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "GOLD",
-            "division": "II",
-            "lp": 81
-          }
+          "rango": null
         },
         "YyfXz-4rKZ5QgvTcRzJI2lZ5MreXs8ne94k5FOj-hTg=": {
           "t": "2026-12-06T21:25:58.000Z",
@@ -3498,11 +3342,7 @@
           "d": 2,
           "a": 9,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "GOLD",
-            "division": "II",
-            "lp": 81
-          }
+          "rango": null
         },
         "YyfXz-4rKZ4xcZ8CjtNGjfo17R6Q8nrU9YzoEDCbpkw=": {
           "t": "2026-12-06T20:54:05.000Z",
@@ -3512,11 +3352,7 @@
           "d": 7,
           "a": 6,
           "pos": "MIDDLE",
-          "rango": {
-            "tier": "GOLD",
-            "division": "II",
-            "lp": 81
-          }
+          "rango": null
         },
         "YyfXz-4rKZ47a33Rt0wruzVjiqHEq8KdvQmEh_x-Gbc=": {
           "t": "2026-12-06T20:08:10.000Z",
@@ -3526,11 +3362,7 @@
           "d": 7,
           "a": 15,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "GOLD",
-            "division": "II",
-            "lp": 81
-          }
+          "rango": null
         },
         "YyfXz-4rKZ7HGn4VQMI8tO_pT8AdN0hcymGettXmyxE=": {
           "t": "2026-12-06T19:19:39.000Z",
@@ -3540,11 +3372,7 @@
           "d": 3,
           "a": 1,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "GOLD",
-            "division": "II",
-            "lp": 51
-          }
+          "rango": null
         },
         "YyfXz-4rKZ5zd0_aJhixk6w1v2Y0HRLawTO7PJOymPE=": {
           "t": "2026-12-05T08:42:07.000Z",
@@ -3554,11 +3382,7 @@
           "d": 6,
           "a": 9,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "GOLD",
-            "division": "II",
-            "lp": 21
-          }
+          "rango": null
         },
         "YyfXz-4rKZ7DlkNdYH_ug0FRQScczXhB8tnyznHWmC0=": {
           "t": "2026-12-05T08:04:32.000Z",
@@ -3568,11 +3392,7 @@
           "d": 3,
           "a": 5,
           "pos": "MIDDLE",
-          "rango": {
-            "tier": "GOLD",
-            "division": "II",
-            "lp": 21
-          }
+          "rango": null
         },
         "YyfXz-4rKZ6E4U0x94CREex8x87SiyAvDhzYdFQxjas=": {
           "t": "2026-12-05T07:36:45.000Z",
@@ -3582,11 +3402,7 @@
           "d": 6,
           "a": 16,
           "pos": "JUNGLE",
-          "rango": {
-            "tier": "GOLD",
-            "division": "II",
-            "lp": 21
-          }
+          "rango": null
         },
         "YyfXz-4rKZ5rKWyXxLjhewYRZFq7A0XRULallHAi56w=": {
           "t": "2026-12-05T06:57:48.000Z",
@@ -3596,11 +3412,7 @@
           "d": 7,
           "a": 3,
           "pos": "MIDDLE",
-          "rango": {
-            "tier": "GOLD",
-            "division": "II",
-            "lp": 21
-          }
+          "rango": null
         },
         "YyfXz-4rKZ7z0o5EEeXJ4I8p4nKJD3SAM1hyIKtrKI0=": {
           "t": "2026-12-05T05:09:34.000Z",
@@ -3610,11 +3422,7 @@
           "d": 2,
           "a": 9,
           "pos": "BOTTOM",
-          "rango": {
-            "tier": "GOLD",
-            "division": "II",
-            "lp": 21
-          }
+          "rango": null
         },
         "YyfXz-4rKZ5cpjU3i0swMPJQJXQCPXMt4vUNj-e2qgQ=": {
           "t": "2026-11-22T23:36:40.000Z",
@@ -3624,11 +3432,7 @@
           "d": 8,
           "a": 5,
           "pos": "MIDDLE",
-          "rango": {
-            "tier": "GOLD",
-            "division": "II",
-            "lp": 31
-          }
+          "rango": null
         },
         "YyfXz-4rKZ6yD7kz6OkXHIqKbJ0R4FzRtAsTV36vCoQ=": {
           "t": "2026-11-07T10:28:25.000Z",
